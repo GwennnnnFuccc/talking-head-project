@@ -1,0 +1,35 @@
+# 系统文件
+Thumbs.db
+ehthumbs.db
+desktop.ini
+.DS_Store
+
+# 编辑器与临时文件
+*.tmp
+*.bak
+*.swp
+*~
+
+# 实际媒体素材（模板仓库只保留目录结构，不跟踪原片和大体积媒体）
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wmv
+*.flv
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.psd
+*.prproj
+
+# 剪映工程缓存与临时文件（保留目录，草稿缓存不入库）
+[Jj]ianying[Pp]ro/
+*.draft
+*.draft_backup
+Cache/
+cache/
+temp/
